@@ -30,7 +30,7 @@ Agent2API is a **local gateway for AI provider configuration management**. It ex
 - 🛡️ **Network endpoints** — choose a custom network endpoint for providers and update tasks
 - 🔑 **Gateway security** — scoped gateway keys, optional human verification for panel sign-in, and model requests refused by default until a key is configured
 - 📊 **Request reports** — request volume, success rate, token usage, cache hit rate and a 365-day heatmap
-- ⏰ **Background maintenance** — model catalog refresh, credential maintenance and software update checks; daily check-in runs per provider on that provider's own window (Qoder 10:01, ZCode 19:01, others follow the schedule time), plus a catch-up round that only touches accounts not yet checked in; additional provider-specific tasks are supplied by plugins
+- ⏰ **Background maintenance** — model catalog refresh, configuration maintenance and software update checks; daily routine maintenance runs per provider on that provider's own window (Qoder 10:01, ZCode 19:01, others follow the schedule time), plus a catch-up round that only touches providers not yet refreshed that day; additional provider-specific tasks are supplied by plugins
 - 🖥️ **Three deployment forms** — Windows / macOS / Linux desktop apps, headless Windows / Linux servers and Docker (amd64 / arm64); no Node runtime required, with a six-language interface
 
 ## ❤️ Sponsors
