@@ -2,7 +2,7 @@
 
 # Agent2API
 
-**An AI routing gateway with Agent client takeover, unifying model APIs and local client configuration**
+**A local gateway for AI provider configuration and unified model APIs**
 
 **English** | [简体中文](./docs/README.zh-CN.md) | [繁體中文](./docs/README.zh-Hant.md) | [日本語](./docs/README.ja.md) | [한국어](./docs/README.ko.md) | [Português (BR)](./docs/README.pt-BR.md)
 
@@ -18,16 +18,16 @@
 
 ---
 
-Agent2API is an **AI routing gateway with Agent client takeover**. It exposes a unified model API for custom AI providers and centralizes account routing, model mapping, gateway keys and request reports. It also manages local Agent clients' connection profiles, including importing, switching and previewing configuration changes.
+Agent2API is a **local gateway for AI provider configuration management**. It exposes a unified model API for providers you configure yourself, and centralizes model mapping, gateway keys and request reports. It also manages connection profiles for your local AI clients, so you can preview and switch between different endpoint configurations.
 
 ## ✨ Key Features
 
 - 🔌 **Unified model APIs** — OpenAI Chat / Responses / Images and Anthropic Messages, with a unified model catalog; Raccoon, Loomy, ModelScope, WorkBuddy and Doubao Work supply image generation, while Raccoon, Loomy, ModelScope and WorkBuddy also support reference-image editing. Both are available as AI assistant tools
-- 🧭 **AI routing** — model mapping, account priority, load balancing, session affinity and failover in one place
-- 🤖 **Agent client takeover** — manage multiple connection profiles for local clients, import existing settings, preview writes and switch between the gateway and custom services
-- 🧩 **Plugin extensions** — install and update additional providers, scheduled tasks and usage collectors on demand as standalone plugins, with regions and quota pools kept isolated; sensitive actions such as local credential access or automated tasks require explicit permission
+- 🧭 **AI routing** — model mapping, provider profile priority, load balancing, session affinity and failover in one place
+- 🤖 **Client profile management** — manage multiple connection profiles for local clients, import your own client configuration, preview writes and switch endpoints
+- 🧩 **Plugin extensions** — install and update additional providers, scheduled tasks and usage collectors on demand as standalone plugins, with regions and usage pools kept isolated; sensitive actions such as local configuration access or scheduled tasks require explicit permission
 - 🧰 **Web tool emulation** — a built-in gateway adapter layer provides standard-protocol tool calling and result round-trips for supported web models, enabled by default and toggleable on demand
-- 🛡️ **Egress proxies** — select proxy-pool exits for accounts and update tasks
+- 🛡️ **Network endpoints** — choose a custom network endpoint for providers and update tasks
 - 🔑 **Gateway security** — scoped gateway keys, optional human verification for panel sign-in, and model requests refused by default until a key is configured
 - 📊 **Request reports** — request volume, success rate, token usage, cache hit rate and a 365-day heatmap
 - ⏰ **Background maintenance** — model catalog refresh, credential maintenance and software update checks; daily check-in runs per provider on that provider's own window (Qoder 10:01, ZCode 19:01, others follow the schedule time), plus a catch-up round that only touches accounts not yet checked in; additional provider-specific tasks are supplied by plugins
