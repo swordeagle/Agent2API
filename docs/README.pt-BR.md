@@ -18,19 +18,19 @@
 
 ---
 
-O Agent2API é um **gateway de roteamento de IA com gerenciamento de clientes Agent**. Ele conecta provedores personalizados a uma API unificada e centraliza o roteamento de contas, mapeamento de modelos, chaves do gateway e relatórios. Também permite importar, alternar e visualizar previamente as configurações de conexão de clientes Agent locais.
+O Agent2API é um **gateway de roteamento de IA com gerenciamento de clientes Agent**. Ele conecta provedores personalizados a uma API unificada e centraliza o roteamento de provedores, mapeamento de modelos, chaves do gateway e relatórios. Também permite importar, alternar e visualizar previamente as configurações de conexão de clientes Agent locais.
 
 ## ✨ Principais recursos
 
 - 🔌 **APIs de modelos unificadas** — OpenAI Chat / Responses / Images, Anthropic Messages e catálogo unificado; Raccoon, Loomy, ModelScope, WorkBuddy e Doubao Work geram imagens, e Raccoon, Loomy, ModelScope e WorkBuddy também editam imagens de referência. Ambos os recursos estão disponíveis como ferramentas do assistente de IA
 - 🧭 **Roteamento de IA** — modelos, prioridade de contas, balanceamento, afinidade de sessão e failover
 - 🤖 **Gerenciamento de clientes Agent** — vários perfis, importação de configurações, prévia de gravação e alternância de serviços
-- 🧩 **Extensões por plugins** — provedores adicionais, tarefas agendadas e coletores de uso são instalados e atualizados sob demanda como plugins independentes, mantendo regiões e cotas isoladas; ações sensíveis como leitura de credenciais locais ou tarefas automatizadas exigem autorização explícita
+- 🧩 **Extensões por plugins** — provedores adicionais, tarefas agendadas e coletores de uso são instalados e atualizados sob demanda como plugins independentes, mantendo regiões e cotas isoladas; ações sensíveis como leitura de configurações locais ou tarefas agendadas exigem autorização explícita
 - 🧰 **Emulação de ferramentas web** — uma camada adaptadora integrada ao gateway oferece chamadas de ferramentas e retorno de resultados compatíveis com protocolos padrão para modelos web suportados; ativada por padrão e configurável sob demanda
-- 🛡️ **Proxies de saída** — saídas do pool de proxies para contas e tarefas de atualização
+- 🛡️ **Endpoints de rede** — endpoint de rede personalizado para provedores e tarefas de atualização
 - 🔑 **Segurança do gateway** — chaves com escopo, verificação humana no painel e recusa de modelos sem chave configurada
 - 📊 **Relatórios** — volume, sucesso, tokens, acerto de cache e mapa de calor de 365 dias
-- ⏰ **Manutenção em segundo plano** — modelos, credenciais e atualizações; o check-in diário roda no horário de janela de cada provedor (Qoder 10:01, ZCode 19:01, os demais seguem o horário da agenda), com uma rodada de recuperação que só trata contas ainda não confirmadas no dia; tarefas de provedores adicionais vêm de plugins
+- ⏰ **Manutenção em segundo plano** — modelos, configurações e atualizações; a manutenção diária roda no horário de janela de cada provedor (Qoder 10:01, ZCode 19:01, os demais seguem o horário da agenda), com uma rodada de recuperação que só trata itens ainda não atualizados no dia; tarefas de provedores adicionais vêm de plugins
 - 🖥️ **Três formas de execução** — desktop Windows / macOS / Linux, servidor Windows / Linux e Docker (amd64 / arm64); sem runtime Node, interface em seis idiomas
 
 ## ❤️ Patrocinadores
@@ -119,7 +119,7 @@ Clique em **Add account** para fazer login via plugin ou escolher um modelo de A
   <img src="../desktop-tauri/ui/assets/docs/en/accounts-add-light.webp" alt="Adicionar conta: alternar entre plugins, modelos de API e provedores personalizados" />
 </picture>
 
-Gerencie o pool de contas, vincule proxies de saída independentes, ative/desative contas e acompanhe os saldos:
+Gerencie as contas, defina um endpoint de rede por conta, ative/desative contas e acompanhe o uso:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../desktop-tauri/ui/assets/docs/en/accounts-list-dark.webp" />
